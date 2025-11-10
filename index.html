@@ -7,6 +7,115 @@
     <link rel="icon" href="./image/logo.jpg" type="image/x-icon">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Profile Grid Section Styles */
+        .profiles-grid-container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 2rem;
+        }
+
+        .profiles-grid-container h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .profiles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            padding: 0 1rem;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+        }
+
+        .profile-card-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            border: 5px solid #667eea;
+            object-fit: cover;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .profile-card h3 {
+            color: #667eea;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .profile-card .role {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .profile-card .description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .profile-card-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 2rem;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .profile-card-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        .profile-card-link i {
+            margin-left: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .profiles-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .profiles-grid-container h2 {
+                font-size: 2rem;
+            }
+
+            .profile-card {
+                padding: 2rem;
+            }
+
+            .profile-card-image {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
 </head>
 <body>
     
@@ -17,7 +126,6 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="byusa.html">Byusa</a></li>
                 <li><a href="irumva.html">Irumva</a></li>
-                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -29,6 +137,38 @@
         <p>This website showcases the profiles of Byusa and Irumva, two students collaborating on a unified portfolio. <br>Explore our skills, experiences, and hobbies below!</p>
     </div>
 
+   
+    <div class="profiles-grid-container">
+        <h2>Meet Our Team</h2>
+        <div class="profiles-grid">
+            <!-- Profile Card 1 - Byusa David -->
+            <div class="profile-card">
+                <img src="./image/byusa.jpg" alt="Byusa David" class="profile-card-image">
+                <h3>BYUSA David</h3>
+                <p class="role">Front-end Developer</p>
+                <p class="description">
+                    <p>Hello! My name is BYUSA David, I'm a passionate web developer with expertise in front-end technologies.  </p>
+                <a href="byusa.html" class="profile-card-link">
+                    View Profile <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Profile Card 2 - Irumva Henry -->
+            <div class="profile-card">
+                <img src="./image/irumva.jpg" alt="Irumva Henry" class="profile-card-image">
+                <h3>IRUMVA Henry Dieu merci</h3>
+                <p class="role">Full Stack Developer</p>
+                <p class="description">
+                     Passionate developer with expertise in web technologies, problem-solving, 
+                    and creating innovative solutions. Dedicated to continuous learning and growth 
+                    in the tech industry.
+                </p>
+                <a href="irumva.html" class="profile-card-link">
+                    View Profile <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
     
     <footer id="contact">
         <div class="footer-content">
@@ -40,7 +180,7 @@
                         <a href="https://linkedin.com/Byusa David" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                         <a href="https://github.com/byusad2" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
                         <a href="https://facebook.com/Byusa David" target="_blank" title="facebook"><i class="fab fa-facebook"></i></a>
-                        <a href="byusa222@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="mailto:byusa222@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
                     </div>
                 </div>
                 <div class="student-social">
@@ -49,7 +189,7 @@
                         <a href="https://instagram.com/idi_henry" target="_blank" title="instagram"><i class="fab fa-instagram"></i></a>
                         <a href="https://github.com/Dieumerci996" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
                         <a href="https://twitter.com/Dieumerci_12" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="irumvahenry996@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="mailto:irumvahenry996@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
                     </div>
                 </div>
             </div>

@@ -102,11 +102,13 @@
             color: #667eea;
             font-size: 2rem;
             margin-bottom: 0.5rem;
+            transform: 0.3;
         }
 
         .profile-info p {
             color: #666;
             font-size: 1.1rem;
+            transition: 0.3;
         }
 
         
